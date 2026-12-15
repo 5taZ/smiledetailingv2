@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMILEDETAILING Минск — Детейлинг-ателье, полировка, PPF и химчистка</title>
+    <meta
+      name="description"
+      content="Детейлинг-ателье Smiledetailing в Минске (2-й Брестский пер., 43). Полировка кузова от 600 BYN, химчистка салона от 450 BYN, бронеплёнка PPF 200 мкм и керамика 9H. Интерактивный расчёт стоимости онлайн."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-mark">SMILEDETAILING</a>
+
+        <nav class="site-nav" aria-label="Навигация по сайту">
+          <a href="#services">Услуги</a>
+          <a href="#configurator">Конфигуратор</a>
+          <a href="#before-after">До / После</a>
+          <a href="#atelier">Ателье</a>
+        </nav>
+
+        <div class="header-right">
+          <a href="tel:+375445762344" class="header-phone">+375 (44) 576-23-44</a>
+          <a href="#configurator" class="btn btn-champagne btn-sm">Записаться ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- SCREEN 1: QUIET LUXURY PITCH-BLACK HERO -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-header-stack">
+            <h1 class="hero-title">Искусство безупречного глянца</h1>
+            <p class="hero-lead">
+              Детейлинг-ателье Smiledetailing в Минске. Абразивная полировка от 600 BYN, комплексная химчистка с
+              консервацией от 450 BYN, полиуретановая бронеплёнка 200 мкм и керамика 9H.
+            </p>
+            <div class="hero-actions">
+              <a href="#configurator" class="btn btn-champagne btn-lg">Собрать расчёт в BYN ↗</a>
+              <a href="tel:+375445762344" class="hero-quiet-link">Связаться с мастером Михаилом</a>
+            </div>
+          </div>
+
+          <figure class="hero-visual">
+            <img
+              src="./assets/luxury-hero-coupe.jpg"
+              alt="Тёмный металлический автомобиль в закрытом детейлинг-ателье после полировки и защиты"
+              width="1344"
+              height="756"
+              fetchpriority="high"
+            />
+          </figure>
+
+          <div class="hero-foot-strip">
+            <span><strong class="hero-foot-accent">5.0 ★</strong> · Яндекс Карты и 2ГИС</span>
+            <span><strong>г. Минск, 2-й Брестский пер., 43</strong> · Октябрьский район</span>
+            <span><strong>10:00–20:00</strong> · Ежедневно по записи</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 2: "LOVE IN EVERY DETAIL" — 6 UNIQUE-PHOTO EDITORIAL SERVICES -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Внимание к каждой детали</h2>
+            <p class="section-sub">
+              Каждое направление выполняется без спешки в отдельном боксе с личным контролем мастера. Выберите
+              класс вашего автомобиля, чтобы сразу видеть актуальный ориентир в BYN.
+            </p>
+          </div>
+
+          <div class="gallery-toolbar">
+            <div class="class-pills" id="classPills" role="group" aria-label="Класс автомобиля"></div>
+            <span class="mono" style="font-size: 0.78rem; color: var(--ink-muted)">
+              6 направлений · добавление в смету в 1 клик
+            </span>
+          </div>
+
+          <div class="gallery-grid" id="servicesGallery"></div>
+        </div>
+      </section>
+
+      <!-- SCREEN 3: LUXURY 3D STUDIO HOTSPOT CONFIGURATOR + LIVE DATE PICKER -->
+      <section class="section section-subtle" id="configurator">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Персональная конфигурация защиты</h2>
+            <p class="section-sub">
+              Отметьте зоны кузова прямо на автомобиле, выберите тип полиуретана (глянец или стелс-сатин) и
+              удобный день визита — готовая смета в BYN сразу сформируется для отправки в Telegram или Viber.
+            </p>
+          </div>
+
+          <div class="config-bar">
+            <div class="preset-row" id="presetRow"></div>
+            <div class="finish-row" id="finishRow" role="group" aria-label="Тип плёнки и финиш"></div>
+          </div>
+
+          <div class="studio-stage finish-wet" id="studioStage">
+            <div class="studio-hud">
+              <div class="hud-pill" id="hudClassPill">Класс: <strong>Кроссовер</strong></div>
+              <div class="hud-pill" id="hudFinishPill">Покрытие: <strong>Полиуретан TPU 200 мкм</strong></div>
+            </div>
+
+            <img
+              class="studio-car-img"
+              src="./assets/config-car-34.jpg"
+              alt="Студийный автомобиль для интерактивного выбора зон оклейки защитной плёнкой"
+              loading="lazy"
+            />
+
+            <div id="hotspotsLayer"></div>
+          </div>
+
+          <div class="zone-chips-grid" id="zoneChipsGrid"></div>
+
+          <!-- 3-Column Luxury Estimate & Booking Dock -->
+          <div class="dock-grid" id="checkoutDock">
+            <!-- Col 1: Estimate breakdown -->
+            <div class="dock-card">
+              <div>
+                <div class="dock-head">
+                  <h3>Состав сметы</h3>
+                  <span id="dockCount">0 позиций</span>
+                </div>
+                <div class="dock-lines" id="dockLines" style="margin-top: 14px"></div>
+              </div>
+              <div class="dock-discount" id="dockDiscount" hidden>
+                <span>Скидка за полный кузов PPF</span>
+                <strong class="mono" id="dockDiscountVal">−0 BYN</strong>
+              </div>
+            </div>
+
+            <!-- Col 2: Coverage telemetry + 7-day interactive booking calendar -->
+            <div class="dock-card">
+              <div>
+                <div class="dock-head">
+                  <h3>Выбор даты и покрытие</h3>
+                  <span id="calMonthLabel">Ближайшие окна</span>
+                </div>
+
+                <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 12px">
+                  <div class="cal-grid" id="calGrid" role="group" aria-label="Выбор даты записи"></div>
+                  <div class="coverage-row">
+                    <span style="font-size: 0.84rem; color: var(--ink-secondary)">Защита кузова плёнкой</span>
+                    <span class="coverage-num tabular" id="coverageNum">60%</span>
+                  </div>
+                  <div class="coverage-bar" aria-hidden="true">
+                    <div class="coverage-fill" id="coverageFill"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="spec-kv">
+                <div class="spec-kv-row">
+                  <span>Выбранная дата</span>
+                  <strong id="dockDate">—</strong>
+                </div>
+                <div class="spec-kv-row">
+                  <span>Срок в ателье</span>
+                  <strong id="dockDays">1–2 дня</strong>
+                </div>
+                <div class="spec-kv-row">
+                  <span>Толщина плёнки</span>
+                  <strong id="dockMicrons">200 мкм</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Col 3: Total BYN & Direct Messenger Handoff -->
+            <div class="dock-card">
+              <div>
+                <div class="dock-head">
+                  <h3>Ориентир стоимости</h3>
+                  <span>BYN</span>
+                </div>
+                <div class="checkout-total tabular" id="checkoutTotal" style="margin-top: 12px">0 BYN</div>
+              </div>
+
+              <form class="checkout-form" id="bookingForm" novalidate>
+                <input
+                  class="field-input"
+                  id="carModelInput"
+                  type="text"
+                  placeholder="Марка и модель (напр. BMW X5 / Geely Monjaro)"
+                  aria-label="Марка и модель авто"
+                  autocomplete="off"
+                />
+                <input
+                  class="field-input mono"
+                  id="phoneInput"
+                  type="tel"
+                  inputmode="tel"
+                  placeholder="+375 (29) 000-00-00"
+                  aria-label="Ваш телефон в Беларуси"
+                  autocomplete="tel"
+                />
+                <span class="field-error" id="formError" role="alert"></span>
+
+                <label class="consent-row">
+                  <input type="checkbox" id="consentCheck" checked />
+                  <span>
+                    Согласен на обработку данных для расчёта
+                    (<button type="button" class="consent-link" id="openPrivacyBtn">Закон РБ № 99-З</button>)
+                  </span>
+                </label>
+
+                <button type="submit" class="btn btn-champagne btn-lg btn-full">Отправить расчёт в Telegram ↗</button>
+
+                <div class="checkout-secondary">
+                  <button type="button" class="btn btn-outline btn-sm" id="sendViberBtn">В Viber</button>
+                  <button type="button" class="btn btn-outline btn-sm" id="copySummaryBtn">Скопировать</button>
+                </div>
+
+                <p class="checkout-note">
+                  Полировка (от 600 BYN) и химчистка (от 450 BYN) — базовый прайс Smiledetailing. Расчёт зон PPF —
+                  ориентир по Минску, точную смету Михаил подтвердит после осмотра ЛКП.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 4: BEFORE / AFTER LED INSPECTION -->
+      <section class="section" id="before-after">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Результат под инспекционным светом</h2>
+            <p class="section-sub">
+              Сравните состояние тёмного лака после зимних моек и глубину отражения после многоэтапной абразивной
+              коррекции без маскирующих составов.
+            </p>
+          </div>
+
+          <div class="inspect-grid">
+            <div class="inspect-stage" id="inspectStage" data-view="split">
+              <div class="inspect-toolbar" role="group" aria-label="Режим просмотра состояния лака">
+                <button type="button" class="inspect-tab is-active" data-inspect="split" aria-pressed="true">
+                  Рядом
+                </button>
+                <button type="button" class="inspect-tab" data-inspect="before" aria-pressed="false">
+                  До полировки
+                </button>
+                <button type="button" class="inspect-tab" data-inspect="after" aria-pressed="false">
+                  После коррекции
+                </button>
+              </div>
+
+              <div class="inspect-plates">
+                <figure class="inspect-plate" data-plate="before">
+                  <img src="./assets/polish-before.jpg" alt="Круговая паутинка на тёмном лаке до полировки" loading="lazy" />
+                  <figcaption class="plate-tag">До · паутинка и муть</figcaption>
+                </figure>
+                <figure class="inspect-plate" data-plate="after">
+                  <img src="./assets/polish-after.jpg" alt="Зеркальный глянец тёмного лака после полировки" loading="lazy" />
+                  <figcaption class="plate-tag plate-tag-after">После · зеркальный глянец</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="inspect-copy">
+              <h3>Бережная работа с заводским слоем лака</h3>
+              <p>
+                Перед началом полировки делаем замер толщины покрытия толщиномером на каждой детали. Подбираем
+                связку паст индивидуально под мягкий азиатский или твёрдый немецкий лак, а приёмку проводим
+                вместе с вами под направленными LED-лампами.
+              </p>
+              <div class="spec-kv">
+                <div class="spec-kv-row">
+                  <span>Полировка кузова</span>
+                  <strong>от 600 BYN</strong>
+                </div>
+                <div class="spec-kv-row">
+                  <span>Химчистка с консервацией</span>
+                  <strong>от 450 BYN</strong>
+                </div>
+                <div class="spec-kv-row">
+                  <span>Рейтинг владельцев</span>
+                  <strong style="color: var(--champagne)">5.0 · Яндекс Карты и 2ГИС</strong>
+                </div>
+              </div>
+              <div>
+                <button type="button" class="btn btn-champagne" id="quickAddPolishBtn">
+                  Добавить полировку в расчёт
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 5: "WE WILL TAKE GOOD CARE OF YOUR CAR" + BOOKING BANNER -->
+      <section class="section section-subtle" id="atelier">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Мы позаботимся о вашем автомобиле</h2>
+            <p class="section-sub">
+              Владельцы на Яндекс Картах и 2ГИС отмечают педантичность, аккуратную работу с салоном и принцип
+              «делают как для себя».
+            </p>
+          </div>
+
+          <div class="promise-grid">
+            <ul class="promise-list">
+              <li>
+                <span class="promise-k">Адрес ателье</span>
+                <div class="promise-v">
+                  г. Минск, 2-й Брестский пер., 43
+                  <small>Октябрьский район · рядом ст. м. «Неморшанский сад» / «Петровщина»</small>
+                </div>
+              </li>
+              <li>
+                <span class="promise-k">Мастер и связь</span>
+                <div class="promise-v">
+                  <a href="tel:+375445762344" class="mono">+375 (44) 576-23-44</a>
+                  <small>Михаил · Telegram, Viber, WhatsApp · без посредников</small>
+                </div>
+              </li>
+              <li>
+                <span class="promise-k">Режим работы</span>
+                <div class="promise-v">
+                  Ежедневно, 10:00–20:00
+                  <small>Работаем по предварительной записи с фотоотчётом в мессенджер</small>
+                </div>
+              </li>
+              <li>
+                <span class="promise-k">Instagram</span>
+                <div class="promise-v">
+                  <a href="https://www.instagram.com/smiledetailing/" target="_blank" rel="noopener noreferrer">
+                    @smiledetailing
+                  </a>
+                  <small>Живые проекты, процессы химчистки, полировки и оклейки</small>
+                </div>
+              </li>
+            </ul>
+
+            <div class="booking-banner">
+              <h3>Запишите свой автомобиль на осмотр и расчёт</h3>
+              <p>
+                Пришлите собранную смету из конфигуратора или пару фотографий кузова и салона — назовём точную
+                стоимость в BYN и предложим ближайшие свободные окна на этой неделе.
+              </p>
+              <div class="booking-banner-links">
+                <a href="https://t.me/smiledetailing" target="_blank" rel="noopener noreferrer" class="btn btn-champagne">
+                  Telegram ↗
+                </a>
+                <a href="viber://chat?number=%2B375445762344" class="btn btn-outline">Viber</a>
+                <a
+                  href="https://yandex.by/maps/?text=Smiledetailing%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%202-%D0%B9%20%D0%91%D1%80%D0%B5%D1%81%D1%82%D1%81%D0%BA%D0%B8%D0%B9%2043"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  Яндекс Карты
+                </a>
+                <a
+                  href="https://2gis.by/minsk/search/Smiledetailing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  2ГИС
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong style="color: var(--ink); letter-spacing: 0.14em">SMILEDETAILING</strong> · Минск, 2-й Брестский
+          пер., 43 · Luxury Edition
+        </div>
+        <div class="footer-right">
+          <button type="button" class="btn btn-outline btn-sm" id="openOwnerDrawerBtn">
+            Режим владельца: править прайс
+          </button>
+          <button type="button" class="consent-link" id="openPrivacyFooterBtn">Политика (99-З)</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MOBILE STICKY BAR -->
+    <div class="mobile-bar" id="mobileBar">
+      <div class="mobile-bar-meta">
+        <span id="mobileBarSub">Ориентир расчёта</span>
+        <strong class="tabular" id="mobileBarTotal">0 BYN</strong>
+      </div>
+      <a href="#checkoutDock" class="btn btn-champagne btn-sm">К смете ↗</a>
+    </div>
+
+    <!-- OWNER LIVE PRICE EDITOR DRAWER -->
+    <div class="overlay" id="ownerDrawer" aria-hidden="true">
+      <div class="overlay-backdrop" data-close="ownerDrawer"></div>
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="ownerDrawerTitle">
+        <div class="drawer-head">
+          <h2 id="ownerDrawerTitle">Редактор прайса (BYN)</h2>
+          <button type="button" class="btn btn-outline btn-sm" data-close="ownerDrawer">Закрыть</button>
+        </div>
+        <div class="drawer-body" id="ownerDrawerBody"></div>
+        <div class="drawer-foot">
+          <button type="button" class="btn btn-champagne btn-full" id="saveOwnerPricesBtn">Применить цены</button>
+          <button type="button" class="btn btn-outline" id="resetOwnerPricesBtn">Сброс</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRIVACY POLICY MODAL (Belarus Law 99-Z) -->
+    <div class="overlay overlay-center" id="privacyModal" aria-hidden="true">
+      <div class="overlay-backdrop" data-close="privacyModal"></div>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px">
+          <h2 id="privacyTitle" style="font-size: 1rem; font-weight: 500">Закон РБ № 99-З · Персональные данные</h2>
+          <button type="button" class="btn btn-outline btn-sm" data-close="privacyModal">Закрыть</button>
+        </div>
+        <p style="font-size: 0.9rem; color: var(--ink-secondary); line-height: 1.6; margin-bottom: 12px">
+          Указывая марку авто и телефон в конфигураторе, вы даёте согласие на обработку данных исключительно для
+          предварительного расчёта стоимости работ и связи с мастером в Telegram / Viber или по телефону.
+        </p>
+        <p style="font-size: 0.84rem; color: var(--ink-muted); line-height: 1.55">
+          В демонстрационном прототипе данные не уходят на сторонние серверы. При запуске на боевом белорусском
+          хостинге (Указ Президента РБ № 60) сюда добавляются полные реквизиты и УНП студии.
+        </p>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./studio-config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

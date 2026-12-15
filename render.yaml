@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: smiledetailingv2
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: npm start
+    healthCheckPath: /health
